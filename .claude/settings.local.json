@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(reg query \"HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\User Shell Folders\" /v Desktop)",
+      "Bash(powershell -Command \"[Environment]::GetFolderPath(''Desktop'')\")",
+      "Bash(taskkill:*)",
+      "Bash(pip show:*)",
+      "Bash(pip install:*)",
+      "Bash(Remove-Item -Recurse -Force __pycache__, ui__pycache__, uiwidgets__pycache__, core__pycache__ -ErrorAction SilentlyContinue)",
+      "Bash(Get-ChildItem -Recurse -Filter \"*.pyc\")",
+      "Bash(Remove-Item -Force)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

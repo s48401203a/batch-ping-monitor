@@ -1,0 +1,19 @@
+{
+  "hosts": [
+    {
+      "host": "www.baidu.com",
+      "alias": "www.baidu.com",
+      "checked": true
+    },
+    {
+      "host": "oa.800best.com",
+      "alias": "oa.800best.com",
+      "checked": true
+    },
+    {
+      "host": "vpn.best-inc.com",
+      "alias": "vpn.best-inc.com",
+      "checked": true
+    }
+  ]
+}

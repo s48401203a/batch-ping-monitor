@@ -1,0 +1,9 @@
+# 示例主机列表
+# 格式：IP或域名,别名（别名可选）
+# 以#开头的行为注释
+
+8.8.8.8,Google DNS
+114.114.114.114,114 DNS
+www.baidu.com,百度
+www.bing.com,必应
+localhost,本机
